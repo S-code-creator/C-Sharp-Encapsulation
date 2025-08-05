@@ -1,0 +1,14 @@
+F:\C-Sharp-Encapsulation\bin\Debug\net9.0\C-Sharp-Encapsulation.exe
+F:\C-Sharp-Encapsulation\bin\Debug\net9.0\C-Sharp-Encapsulation.deps.json
+F:\C-Sharp-Encapsulation\bin\Debug\net9.0\C-Sharp-Encapsulation.runtimeconfig.json
+F:\C-Sharp-Encapsulation\bin\Debug\net9.0\C-Sharp-Encapsulation.dll
+F:\C-Sharp-Encapsulation\bin\Debug\net9.0\C-Sharp-Encapsulation.pdb
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.AssemblyInfoInputs.cache
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.AssemblyInfo.cs
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.csproj.CoreCompileInputs.cache
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.dll
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\refint\C-Sharp-Encapsulation.dll
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.pdb
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\C-Sharp-Encapsulation.genruntimeconfig.cache
+F:\C-Sharp-Encapsulation\obj\Debug\net9.0\ref\C-Sharp-Encapsulation.dll
